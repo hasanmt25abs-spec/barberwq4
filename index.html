@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Velor | Pöchlarn</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #0f0f0f;
+            --light: #f4f4f4;
+            --gray: #2a2a2a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        /* Hero Section & Logo */
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1000'); /* Temsili Berber Görseli */
+            background-size: cover;
+            background-position: center;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .logo-box {
+            font-family: 'Cinzel', serif;
+            border: 2px solid var(--light);
+            padding: 20px 40px;
+            margin-bottom: 20px;
+        }
+
+        .logo-text { font-size: 3rem; letter-spacing: 10px; font-weight: 700; }
+        .sub-logo { font-size: 1rem; letter-spacing: 5px; color: var(--gold); }
+
+        /* Kampanya Alanı */
+        .promo {
+            background-color: var(--gold);
+            color: var(--dark);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .promo h2 { font-size: 2.5rem; font-weight: 800;  }
+        .promo p { font-size: 1.2rem; font-weight: 600;  }
+
+        /* Bilgi Kartları */
+        .content-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 60px 10%;
+        }
+
+        .card {
+            background: var(--gray);
+            padding: 40px;
+            border-radius: 5px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); border: 1px solid var(--gold); }
+        .card h3 { color: var(--gold); margin-bottom: 15px; font-family: 'Cinzel', serif; }
+
+        /* İletişim Butonu */
+        .call-btn {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--dark);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            margin-top: 20px;
+            
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            font-size: 0.8rem;
+            border-top: 1px solid var(--gray);
+        }
+
+        @media (max-width: 600px) {
+            .logo-text { font-size: 2rem; }
+            .promo h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-box">
+            <div class="logo-text">S/V</div>
+            <div class="sub-logo">SALON VELOR</div>
+        </div>
+        <p style="letter-spacing: 3px;">HERRN & KINDER </p>
+    </header>
+
+    <section class="promo">
+        <h2>-20% RABATT </h2>
+        <p>auf alle Haarschnitte – Nur mit dieser Karte </p>
+    </section>
+
+    <div class="content-section">
+        <div class="card">
+            <h3>Öffnungszeiten</h3>
+            <p>Montag - Samstag </p>
+            <p style="font-size: 1.5rem; font-weight: 600;">09:00 - 19:00 Uhr </p>
+        </div>
+
+        <div class="card">
+            <h3>Kontakt & Anfahrt</h3>
+            <p>Regensburger Straße 6 </p>
+            <p>3380 Pöchlarn </p>
+            <a href="tel:+436764728900" class="call-btn">+43 676 47 28 900 </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Jetzt vorbeikommen / Jetzt besuchen </p>
+        <p style="margin-top: 10px;">&copy; 2026 Salon Velor. Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+</html>
